@@ -41,7 +41,7 @@
         rel="stylesheet"
     >
 
-    <link rel="stylesheet" href="style.css?v=19">
+    <link rel="stylesheet" href="style.css?v=20">
 
 </head>
 
@@ -155,36 +155,73 @@
 
             <div class="story-build-grid">
 
-                <article class="build-feature">
-    <div class="build-feature-media">
-        <video
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            poster="Images/superhero-build-poster.jpg"
-            aria-label="Close-up views of the custom Man-Man superhero fishing rod"
-        >
-            <source src="Videos/superhero-build.mp4" type="video/mp4">
-            Your browser does not support embedded video.
-        </video>
-    </div>
+                <article class="grayson-build" id="grayson" aria-labelledby="grayson-title">
+                    <div class="grayson-intro">
+                        <div class="grayson-copy">
+                            <p class="build-label">Story Build / Little Johnny</p>
+                            <h3 id="grayson-title">Hard work pays off.</h3>
+                            <p>
+                                The neighbor kid was Johnny-on-the-Spot for a client who
+                                had surgery and couldn&rsquo;t mow the lawn for a while.
+                                That kid did such a good job that his tip was a new custom fishing rod!
+                            </p>
+                            <p>
+                                The client called me, asked if I could build something special,
+                                and put me in touch with the boy&rsquo;s dad. A phone call,
+                                a few texts, and a picture of a super-sweet Nitro boat
+                                gave this build its theme.
+                            </p>
+                            <p>
+                                And voil&agrave;! A thanks-for-mowing-my-lawn-now-get-out-there-and-catch-some-fish
+                                rod was born. The walleye on Lake Winnebago don&rsquo;t stand a chance.
+                            </p>
+                        </div>
+                        <div class="grayson-film">
+                            <video autoplay muted loop playsinline preload="metadata" poster="Images/grayson-build-poster.jpg" aria-label="Little Johnny's custom red, black, and silver fishing rod">
+                                <source src="Videos/grayson-build.mp4" type="video/mp4">
+                                <a href="Videos/grayson-build.mp4">Download the build video</a>.
+                            </video>
+                            <p class="grayson-caption">A Nitro-inspired finish. A thank-you built for the water.</p>
+                        </div>
+                    </div>
+                    <div class="grayson-details">
+                        <figure>
+                            <img src="Images/grayson-grip.jpg" alt="Red and black grip with matching thread wraps on a metallic silver rod blank" width="900" height="1200" loading="lazy">
+                            <figcaption>Bold red and black, from the grip to the wraps.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/grayson-wraps.jpg" alt="Close-up of red and black decorative wraps and the hook keeper on the silver blank" width="1200" height="900" loading="lazy">
+                            <figcaption>The details bring the boat&rsquo;s colors onto the rod.</figcaption>
+                        </figure>
+                    </div>
+                </article>
 
-    <div class="build-feature-copy">
-        <p class="build-label">Story Build</p>
+                <article class="spartan-build" id="spartans-ultralight" aria-labelledby="spartan-title">
+                    <div class="spartan-collage">
+                        <h3 id="spartan-title">The Spartan&rsquo;s Ultralight</h3>
+                        <p class="spartan-story">
+                            The Spartan may never retire...but his brother ordered him
+                            a panfish pole that captures childhood trips with an uncle
+                            who passed many moons ago. A piece of that uncle&rsquo;s
+                            favorite hat is part of the Spartan&rsquo;s foregrip. 
+                            Perched atop a compressed carbon fiber reel seat is a perfectly
+                            tuned Fuji Concept guide train.  This might just be the 3 oz of 
+                            motivation the Spartan needs to head to the lake instead of the office.  
 
-        <h3>A superhero who helps people.</h3>
-
-        <p>
-            This rod was inspired by a childhood superhero alter ego,
-            Man-Man—a hero whose power was helping others. The red-and-blue
-            grip, custom shield, and matching details carry his character
-            into a rod made for the water.
-        </p>
-    </div>
-</article>
-
+                        </p>
+                        <img class="spartan-emblem" src="Images/spartan-magic-hour.jpg" alt="Magic Hour sunset fishing emblem on the rod's butt cap" width="640" height="656" loading="lazy">
+                        <img class="spartan-handle" src="Images/spartan-handle.jpg" alt="Custom cork handle with checkerboard accents, black reel seat, and a piece of the uncle's favorite hat" width="690" height="2048" loading="lazy">
+                        <img class="spartan-wrap" src="Images/spartan-wrap.jpg" alt="Green and white wraps with a Spartan graphic" width="1200" height="492" loading="lazy">
+                        <img class="spartan-specs" src="Images/spartan-specs.jpg" alt="Rod specifications on the green blank: 5 feet 6 inches, 2–6 pound line, and 1/16–1/4 ounce lures" width="1200" height="445" loading="lazy">
+                    </div>
+                    <details class="spartan-video">
+                        <summary>Watch the Spartan&rsquo;s Ultralight showcase video</summary>
+                        <video controls playsinline preload="none" poster="Images/spartan-video-poster.jpg" aria-label="The Spartan's Ultralight custom fishing rod">
+                            <source src="Videos/spartan-ultralight-build.mp4?v=2" type="video/mp4">
+                            <a href="Videos/spartan-ultralight-build.mp4?v=2">Download the build video</a>.
+                        </video>
+                    </details>
+                </article>
 <article class="build-feature build-feature--reverse build-feature--landscape" id="sturgeon-hunter">
     <div class="build-feature-copy">
         <p class="build-label">Story Build / Sturgeon Hunter</p>
@@ -216,70 +253,46 @@
         </p>
     </div>
 </article>
-                <article class="spartan-build" id="spartans-ultralight" aria-labelledby="spartan-title">
-                    <div class="spartan-collage">
-                        <h3 id="spartan-title">The Spartan&rsquo;s Ultralight</h3>
-                        <p class="spartan-story">
-                            The Spartan may never retire...but his brother ordered him
-                            a panfish pole that captures childhood trips with an uncle
-                            who passed many moons ago. A piece of that uncle&rsquo;s
-                            favorite hat is part of the Spartan&rsquo;s foregrip. 
-                            Perched atop a compressed carbon fiber reel seat is a perfectly
-                            tuned Fuji Concept guide train.  This might just be the 3 oz of 
-                            motivation the Spartan needs to head to the lake instead of the office.  
+                <article class="build-feature">
+    <div class="build-feature-media">
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="Images/superhero-build-poster.jpg"
+            aria-label="Close-up views of the custom Man-Man superhero fishing rod"
+        >
+            <source src="Videos/superhero-build.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+        </video>
+    </div>
 
-                        </p>
-                        <img class="spartan-emblem" src="Images/spartan-magic-hour.jpg" alt="Magic Hour sunset fishing emblem on the rod's butt cap" width="640" height="656" loading="lazy">
-                        <img class="spartan-handle" src="Images/spartan-handle.jpg" alt="Custom cork handle with checkerboard accents, black reel seat, and a piece of the uncle's favorite hat" width="690" height="2048" loading="lazy">
-                        <img class="spartan-wrap" src="Images/spartan-wrap.jpg" alt="Green and white wraps with a Spartan graphic" width="1200" height="492" loading="lazy">
-                        <img class="spartan-specs" src="Images/spartan-specs.jpg" alt="Rod specifications on the green blank: 5 feet 6 inches, 2–6 pound line, and 1/16–1/4 ounce lures" width="1200" height="445" loading="lazy">
+    <div class="build-feature-copy">
+        <p class="build-label">Story Build</p>
+
+        <h3>A superhero who helps people.</h3>
+
+        <p>
+            This rod was inspired by a childhood superhero alter ego,
+            Man-Man—a hero whose power was helping others. The red-and-blue
+            grip, custom shield, and matching details carry his character
+            into a rod made for the water.
+        </p>
+    </div>
+</article>
+
+                <article class="build-feature build-feature--landscape redfish-build" id="redfish-blues" aria-labelledby="redfish-title">
+                    <div class="build-feature-copy">
+                        <p class="build-label">Story Build</p>
+                        <h3 id="redfish-title">Redfish Blues Build</h3>
+                        <p class="build-feature-description">Chasing redfish in the gulf coast marshes with a fly rod was on his bucket list. He wanted to do it in style. The resulting rod made both happen.</p>
+                        <img src="Images/redfish-blues-overview.jpeg" alt="Four sections of the blue fly rod laid out on a wooden workbench" width="2856" height="1248" loading="lazy">
                     </div>
-                    <details class="spartan-video">
-                        <summary>Watch the Spartan&rsquo;s Ultralight showcase video</summary>
-                        <video controls playsinline preload="none" poster="Images/spartan-video-poster.jpg" aria-label="The Spartan's Ultralight custom fishing rod">
-                            <source src="Videos/spartan-ultralight-build.mp4?v=2" type="video/mp4">
-                            <a href="Videos/spartan-ultralight-build.mp4?v=2">Download the build video</a>.
-                        </video>
-                    </details>
-                </article>
-                <article class="grayson-build" id="grayson" aria-labelledby="grayson-title">
-                    <div class="grayson-intro">
-                        <div class="grayson-copy">
-                            <p class="build-label">Story Build / Grayson</p>
-                            <h3 id="grayson-title">Hard work pays off.</h3>
-                            <p>
-                                The neighbor kid was Johnny-on-the-Spot for a client who
-                                had surgery and couldn&rsquo;t mow the lawn for a while.
-                                That kid did such a good job that his tip was a new custom fishing rod!
-                            </p>
-                            <p>
-                                The client called me, asked if I could build something special,
-                                and put me in touch with the boy&rsquo;s dad. A phone call,
-                                a few texts, and a picture of a super-sweet Nitro boat
-                                gave this build its theme.
-                            </p>
-                            <p>
-                                And voil&agrave;! A thanks-for-mowing-my-lawn-now-get-out-there-and-catch-some-fish
-                                rod was born. The walleye on Lake Winnebago don&rsquo;t stand a chance.
-                            </p>
-                        </div>
-                        <div class="grayson-film">
-                            <video autoplay muted loop playsinline preload="metadata" poster="Images/grayson-build-poster.jpg" aria-label="Grayson's custom red, black, and silver fishing rod">
-                                <source src="Videos/grayson-build.mp4" type="video/mp4">
-                                <a href="Videos/grayson-build.mp4">Download the build video</a>.
-                            </video>
-                            <p class="grayson-caption">A Nitro-inspired finish. A thank-you built for the water.</p>
-                        </div>
-                    </div>
-                    <div class="grayson-details">
-                        <figure>
-                            <img src="Images/grayson-grip.jpg" alt="Red and black grip with matching thread wraps on a metallic silver rod blank" width="900" height="1200" loading="lazy">
-                            <figcaption>Bold red and black, from the grip to the wraps.</figcaption>
-                        </figure>
-                        <figure>
-                            <img src="Images/grayson-wraps.jpg" alt="Close-up of red and black decorative wraps and the hook keeper on the silver blank" width="1200" height="900" loading="lazy">
-                            <figcaption>The details bring the boat&rsquo;s colors onto the rod.</figcaption>
-                        </figure>
+                    <div class="redfish-details">
+                        <img src="Images/redfish-blues-grip.jpeg" alt="Patterned cork grip and reel seat beside the blue rod sections" width="1529" height="2856" loading="lazy">
+                        <img src="Images/redfish-blues-guide.jpeg" alt="Close-up of a black line guide and the dark bands in the cork handle" width="1512" height="2016" loading="lazy">
                     </div>
                 </article>
             </div>

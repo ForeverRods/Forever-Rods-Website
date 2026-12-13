@@ -49,7 +49,13 @@ h1, h2, h3 { font-family: "Libre Franklin", sans-serif; line-height: 1.04; }
 h1 { max-width: 720px; margin: 0; font-size: clamp(3rem, 4.6vw, 5.25rem); letter-spacing: -.075em; }
 h1 em { color: #dbc8a2; font-weight: 700; }
 .hero-lead { max-width: 580px; margin: 2rem 0; color: #d8dfda; font-size: 1.13rem; }
-.hero-actions { display: flex; align-items: center; gap: 1.6rem; margin-top: .5rem; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: .5rem; }
+.watch-build { gap: .55rem; border: 1px solid #dbc8a2; }
+.watch-build:hover, .watch-build:focus-visible { background: #dbc8a2; color: var(--forest); }
+.film { background: var(--forest); color: var(--cream); }
+.film main { width: min(92%, 1120px, 125vh); margin: auto; padding: 4vh 0; }
+.film h1 { margin: 3vh 0; max-width: none; font-size: clamp(2rem, 4vw, 3.5rem); }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: black; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: .8rem 1.35rem; font-weight: 700; text-decoration: none; }
 .button-primary { background: var(--orange); color: white; }
 .text-link { font-weight: 700; text-underline-offset: .3rem; }
@@ -1023,6 +1029,21 @@ footer p { margin: 0; }
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         grid-template-areas: "title title" "story story" "emblem handle" "wrap wrap" "specs specs";
     }
+}
+
+.redfish-build .build-feature-copy { justify-content: center; }
+.redfish-build img { width: 100%; height: auto; }
+.redfish-build .build-feature-copy img { margin-top: 1.5rem; }
+.redfish-details {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: .75rem;
+    padding: clamp(1.5rem, 3vw, 3rem);
+    padding-left: 0;
+}
+@media (max-width: 760px) {
+    .redfish-details { padding: 0 1.5rem 1.5rem; }
 }
 
 /* Grayson's Nitro-inspired story build */
